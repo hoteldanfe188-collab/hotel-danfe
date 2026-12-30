@@ -22,6 +22,7 @@ Website and admin panel for Hotel Danfe in Silgadhi, Doti, Nepal. The owner is n
 
 ## Design
 - Keep the palette at the top of `globals.css` (forest, pine, sage, mint, cream, gold), with Cormorant Garamond for headings and Outfit for text
+- The admin panel has its own look: dark glass, Mukta, and coloured cards. Don't recolour it to match the website
 - No emojis, no small capital labels, no glows, no colour gradients behind text, no animation that loops
 - Icons come from lucide-react: thin lines, one colour
 - Plain, short, factual text in sentence case. Don't invent reviews, ratings or facts about the hotel

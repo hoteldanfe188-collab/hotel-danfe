@@ -28,7 +28,7 @@ export function Shell({ children, owner, name, fresh, next }: { children: React.
   return (
     <div className="shell">
       <aside className={open ? "side glass open" : "side glass"}>
-        <Link className="brand" href="/admin"><img src="/images/icon.png" alt="" width={32} height={32} /><span>Hotel Danfe</span></Link>
+        <Link className="brand" href="/admin"><img src="/danfe/mark.webp" alt="" width={32} height={32} /><span>Hotel Danfe</span></Link>
         <nav aria-label="Admin">
           {groups.filter((g) => owner || !("owner" in g)).map((g) => (
             <div key={g.name}><p>{g.name}</p>{g.items.map(([href, label, Icon]) => (

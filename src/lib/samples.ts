@@ -95,10 +95,10 @@ const settings: Record<string, string> = {
 // A place is written as "page:about", or as "room/hill-view-room" for the room with that web address.
 const U = "https://images.unsplash.com/photo-", temple = "/images/doti.jpg", templeAlt = "Statue of the goddess with eight arms above a large lion’s head in Silgadhi";
 const photos: [string, string, string, string, boolean, number, number][] = [
-  ["top:home", `${U}1506905925346-21bda4d32df4`, "Stock photo of mountains", "", false, 2000, 1250],
-  ["top:explore", `${U}1544735716-392fe2489ffa`, "Stock photo of the Himalaya", "", false, 2000, 1250],
+  ["top:home", `${U}1506905925346-21bda4d32df4`, "Stock photo of mountains", "", false, 1800, 1200],
+  ["top:explore", `${U}1544735716-392fe2489ffa`, "Stock photo of the Himalaya", "", false, 1800, 1200],
   ["top:rooms", `${U}1591088398332-8a7791972843`, "Stock photo of a hotel room", "", false, 2000, 1250],
-  ["page:home", `${U}1544735716-392fe2489ffa`, "Stock photo of the Himalaya", "", false, 1200, 1300],
+  ["page:home", `${U}1571896349842-33c89424de2d`, "Stock photo of a hotel", "", false, 1200, 1000],
   ["room/hill-view-room", `${U}1631049307264-da0ec9d70304`, "Stock photo of a hotel room", "Rooms", true, 1500, 1000],
   ["room/deluxe-suite", `${U}1591088398332-8a7791972843`, "Stock photo of a hotel suite", "Rooms", true, 1500, 1000],
   ["room/family-room", `${U}1582719478250-c89cae4dc85b`, "Stock photo of a hotel room", "Rooms", true, 1500, 1000],
@@ -107,7 +107,7 @@ const photos: [string, string, string, string, boolean, number, number][] = [
   ["package/family-weekend", `${U}1582719478250-c89cae4dc85b`, "Stock photo of a hotel room", "", false, 1500, 1000],
   ["place/khaptad-national-park", `${U}1506905925346-21bda4d32df4`, "Stock photo of mountains", "Views", true, 1500, 1000],
   ["place/seti-river-valley", `${U}1586348943529-beaae6c28db9`, "Stock photo of a river", "Views", true, 1500, 1000],
-  ["place/doti-kingdom-ruins", `${U}1544735716-392fe2489ffa`, "Stock photo of the Himalaya", "Views", true, 1500, 1000],
+  ["place/doti-kingdom-ruins", `${U}1587474260584-136574528ed5`, "Stock photo of a monument", "Views", true, 1500, 1000],
   ["place/gurukhola-dham", `${U}1518002054494-3a6f94352e9d`, "Stock photo", "", false, 1500, 1000],
   ["place/silgadhi-hills", `${U}1464822759023-fed622ff2c3b`, "Stock photo of mountains", "Views", true, 1500, 1000],
   ["place/shaileshwari-temple", temple, templeAlt, "Views", true, 841, 900],
